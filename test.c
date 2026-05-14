@@ -1,16 +1,16 @@
 #include <stdio.h>
 int main()
 {
-    int a,b,max;
+    int a,c,max;
     printf("请输入两个整数：");
     scanf("%d%d",&a,&b);
-    if(a > b)
+    if(a > c)
     {
         max = a;
     }
     else
     {
-        max = b;
+        max = c;
     }
     printf("最大值为：%d\n",max);
     return 0;
